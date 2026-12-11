@@ -1,0 +1,7 @@
+{"time": "2026-11-27T14:51:57+00:00", "actor": "Department administrator", "action": "create", "asset_id": "LAP-001", "detail": "Dell Latitude 5440"}
+{"time": "2026-11-27T14:51:57+00:00", "actor": "Department administrator", "action": "create", "asset_id": "PRJ-001", "detail": "Epson EB-X06 Projector"}
+{"time": "2026-11-27T14:51:57+00:00", "actor": "Department administrator", "action": "create", "asset_id": "RTR-001", "detail": "Cisco Catalyst Router"}
+{"time": "2026-11-27T14:51:57+00:00", "actor": "Department administrator", "action": "create", "asset_id": "KIT-001", "detail": "Arduino Starter Kit"}
+{"time": "2026-11-27T14:51:57+00:00", "actor": "Department administrator", "action": "issue", "asset_id": "LAP-001", "detail": "to Dr. Meera Rao, due 2026-12-04"}
+{"time": "2026-11-27T14:51:57+00:00", "actor": "Department administrator", "action": "return", "asset_id": "LAP-001", "detail": "from Dr. Meera Rao"}
+{"time": "2026-11-27T14:51:57+00:00", "actor": "Department administrator", "action": "delete", "asset_id": "KIT-001", "detail": "Arduino Starter Kit"}

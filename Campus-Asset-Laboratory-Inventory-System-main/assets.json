@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "asset_id": "LAP-001",
+      "name": "Dell Latitude 5440",
+      "category": "Laptop",
+      "purchase_date": "2024-08-01",
+      "condition": "good",
+      "status": "available"
+    },
+    {
+      "asset_id": "PRJ-001",
+      "name": "Epson EB-X06 Projector",
+      "category": "Projector",
+      "purchase_date": "2023-03-15",
+      "condition": "fair",
+      "status": "available"
+    },
+    {
+      "asset_id": "RTR-001",
+      "name": "Cisco Catalyst Router",
+      "category": "Router",
+      "purchase_date": "2022-11-20",
+      "condition": "good",
+      "status": "available"
+    }
+  ],
+  "transactions": [
+    {
+      "txn_id": 1,
+      "asset_id": "LAP-001",
+      "borrower": "Dr. Meera Rao",
+      "issue_date": "2026-11-27",
+      "expected_return": "2026-12-04",
+      "returned_on": "2026-12-02",
+      "return_condition": "good"
+    }
+  ]
+}

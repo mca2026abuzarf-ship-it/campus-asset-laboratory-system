@@ -1,0 +1,175 @@
+Warning: assets.json did not exist; created a new empty register.
+Role (this selects which menu items you see; it is NOT authentication):
+  1. Lab assistant
+  2. Faculty member
+  3. Department administrator
+Choose role: 
+=== Campus Asset Register ===
+  1. Add asset
+  2. List assets
+  3. Search assets
+  4. Update asset
+  5. Delete asset
+  6. Issue asset
+  7. Return asset
+  8. Transaction history
+  9. Overdue items
+  0. Exit
+Asset ID (e.g. LAP-001): Name: Category: Purchase date (YYYY-MM-DD): Condition (new/good/fair/poor) [good]: Status (available/under_repair/retired) [available]: Created: LAP-001    Dell Latitude 5440       Laptop       bought 2024-08-01  good  [available]
+
+=== Campus Asset Register ===
+  1. Add asset
+  2. List assets
+  3. Search assets
+  4. Update asset
+  5. Delete asset
+  6. Issue asset
+  7. Return asset
+  8. Transaction history
+  9. Overdue items
+  0. Exit
+Asset ID (e.g. LAP-001): Name: Category: Purchase date (YYYY-MM-DD): Condition (new/good/fair/poor) [good]: Status (available/under_repair/retired) [available]: Created: PRJ-001    Epson EB-X06 Projector   Projector    bought 2023-03-15  fair  [available]
+
+=== Campus Asset Register ===
+  1. Add asset
+  2. List assets
+  3. Search assets
+  4. Update asset
+  5. Delete asset
+  6. Issue asset
+  7. Return asset
+  8. Transaction history
+  9. Overdue items
+  0. Exit
+Asset ID (e.g. LAP-001): Name: Category: Purchase date (YYYY-MM-DD): Condition (new/good/fair/poor) [good]: Status (available/under_repair/retired) [available]: Created: RTR-001    Cisco Catalyst Router    Router       bought 2022-11-20  good  [available]
+
+=== Campus Asset Register ===
+  1. Add asset
+  2. List assets
+  3. Search assets
+  4. Update asset
+  5. Delete asset
+  6. Issue asset
+  7. Return asset
+  8. Transaction history
+  9. Overdue items
+  0. Exit
+Asset ID (e.g. LAP-001): Name: Category: Purchase date (YYYY-MM-DD): Condition (new/good/fair/poor) [good]: Status (available/under_repair/retired) [available]: Created: KIT-001    Arduino Starter Kit      Lab kit      bought 2025-01-10  new   [under_repair]
+
+=== Campus Asset Register ===
+  1. Add asset
+  2. List assets
+  3. Search assets
+  4. Update asset
+  5. Delete asset
+  6. Issue asset
+  7. Return asset
+  8. Transaction history
+  9. Overdue items
+  0. Exit
+Asset ID to issue: Borrower name: Expected return date (YYYY-MM-DD): Issue date (blank = today): Issued: #1 LAP-001 -> Dr. Meera Rao (issued 2026-11-27, due 2026-12-04, NOT returned)
+
+=== Campus Asset Register ===
+  1. Add asset
+  2. List assets
+  3. Search assets
+  4. Update asset
+  5. Delete asset
+  6. Issue asset
+  7. Return asset
+  8. Transaction history
+  9. Overdue items
+  0. Exit
+Asset ID to delete: Really delete LAP-001 - Dell Latitude 5440? (yes/no) [no]: Error: Cannot delete LAP-001: it is currently ISSUED to Dr. Meera Rao (due 2026-12-04). Deleting it would lose track of an item that is physically out of the lab. Return it first, or retire it after it comes back.
+
+=== Campus Asset Register ===
+  1. Add asset
+  2. List assets
+  3. Search assets
+  4. Update asset
+  5. Delete asset
+  6. Issue asset
+  7. Return asset
+  8. Transaction history
+  9. Overdue items
+  0. Exit
+Asset ID to issue: Borrower name: Expected return date (YYYY-MM-DD): Issue date (blank = today): Error: LAP-001 cannot be issued: its status is 'issued' (only 'available' assets can be issued).
+
+=== Campus Asset Register ===
+  1. Add asset
+  2. List assets
+  3. Search assets
+  4. Update asset
+  5. Delete asset
+  6. Issue asset
+  7. Return asset
+  8. Transaction history
+  9. Overdue items
+  0. Exit
+Asset ID being returned: Return date (blank = today): Condition on return (blank = unchanged): Returned: #1 LAP-001 -> Dr. Meera Rao (issued 2026-11-27, due 2026-12-04, returned 2026-12-02)
+
+=== Campus Asset Register ===
+  1. Add asset
+  2. List assets
+  3. Search assets
+  4. Update asset
+  5. Delete asset
+  6. Issue asset
+  7. Return asset
+  8. Transaction history
+  9. Overdue items
+  0. Exit
+Asset ID to delete: Really delete KIT-001 - Arduino Starter Kit? (yes/no) [no]: Deleted KIT-001.
+
+=== Campus Asset Register ===
+  1. Add asset
+  2. List assets
+  3. Search assets
+  4. Update asset
+  5. Delete asset
+  6. Issue asset
+  7. Return asset
+  8. Transaction history
+  9. Overdue items
+  0. Exit
+Asset ID to issue: Borrower name: Expected return date (YYYY-MM-DD): Issue date (blank = today): Error: Expected return date '2026-13-45' is not a valid date; use YYYY-MM-DD (e.g. 2025-07-31).
+
+=== Campus Asset Register ===
+  1. Add asset
+  2. List assets
+  3. Search assets
+  4. Update asset
+  5. Delete asset
+  6. Issue asset
+  7. Return asset
+  8. Transaction history
+  9. Overdue items
+  0. Exit
+Search text (ID, name, category, status, condition):   PRJ-001    Epson EB-X06 Projector   Projector    bought 2023-03-15  fair  [available]
+  -- 1 asset(s)
+
+=== Campus Asset Register ===
+  1. Add asset
+  2. List assets
+  3. Search assets
+  4. Update asset
+  5. Delete asset
+  6. Issue asset
+  7. Return asset
+  8. Transaction history
+  9. Overdue items
+  0. Exit
+Asset ID (blank = all):   #1 LAP-001 -> Dr. Meera Rao (issued 2026-11-27, due 2026-12-04, returned 2026-12-02)
+
+=== Campus Asset Register ===
+  1. Add asset
+  2. List assets
+  3. Search assets
+  4. Update asset
+  5. Delete asset
+  6. Issue asset
+  7. Return asset
+  8. Transaction history
+  9. Overdue items
+  0. Exit
+Goodbye.
